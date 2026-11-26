@@ -1,0 +1,2047 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites | College Canteen</title>
+
+    <link rel="stylesheet" href="content.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">🍔 Campus Bites</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#cart" class="cart-button">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Delicious Food, <br> Just a Click Away!</h1>
+
+            <p>
+                Order your favourite meals from your college canteen.
+                Fresh food, affordable prices and quick service.
+            </p>
+
+            <a href="#menu" class="main-button">Order Now</a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                alt="Delicious pizza">
+        </div>
+
+    </section>
+
+
+    <!-- FOOD CATEGORIES -->
+
+    <section class="categories">
+
+        <h2>Explore Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">🍕 Pizza</div>
+            <div class="category-card">🍔 Burgers</div>
+            <div class="category-card">🥪 Sandwiches</div>
+            <div class="category-card">🍜 Snacks</div>
+            <div class="category-card">🥤 Drinks</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD MENU -->
+
+    <section class="menu-section" id="menu">
+
+        <h2>Our Popular Menu</h2>
+
+        <p class="section-description">
+            Choose your favourite food and enjoy delicious meals.
+        </p>
+
+        <div class="food-container" id="food-container">
+
+            <!-- JavaScript will display food items here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- CART SECTION -->
+
+    <section class="cart-section" id="cart">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cart-items">
+
+            <p>Your cart is empty!</p>
+
+        </div>
+
+        <div class="cart-total">
+
+            <h3>Total: ₹<span id="total-price">0</span></h3>
+
+            <button onclick="placeOrder()" class="order-button">
+                Place Order
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <h2>About Campus Bites</h2>
+
+        <p>
+            Campus Bites is a digital food ordering platform designed
+            especially for college students. Our aim is to make canteen
+            food ordering simple, convenient and time-saving.
+
+            Students can explore the menu, select their favourite food,
+            add items to their cart and place orders without standing
+            in long queues.
+        </p>
+
+        <div class="about-features">
+
+            <div>⚡ Quick Ordering</div>
+            <div>🍽️ Fresh Food</div>
+            <div>💰 Student-Friendly Prices</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Have questions? We would love to hear from you!</p>
+
+        <p>📍 College Campus Canteen</p>
+
+        <p>📧 campusbites@gmail.com</p>
+
+        <p>📞 +91 9876543210</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Campus Bites | College Canteen Food Ordering</p>
+
+        <p>Made with ❤️ for College Students</p>
+
+    </footer>
+
+
+    <script src="content.js"></script>
+
+</body>
+
+</html>!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites | College Canteen</title>
+
+    <link rel="stylesheet" href="content.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">🍔 Campus Bites</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#cart" class="cart-button">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Delicious Food, <br> Just a Click Away!</h1>
+
+            <p>
+                Order your favourite meals from your college canteen.
+                Fresh food, affordable prices and quick service.
+            </p>
+
+            <a href="#menu" class="main-button">Order Now</a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                alt="Delicious pizza">
+        </div>
+
+    </section>
+
+
+    <!-- FOOD CATEGORIES -->
+
+    <section class="categories">
+
+        <h2>Explore Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">🍕 Pizza</div>
+            <div class="category-card">🍔 Burgers</div>
+            <div class="category-card">🥪 Sandwiches</div>
+            <div class="category-card">🍜 Snacks</div>
+            <div class="category-card">🥤 Drinks</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD MENU -->
+
+    <section class="menu-section" id="menu">
+
+        <h2>Our Popular Menu</h2>
+
+        <p class="section-description">
+            Choose your favourite food and enjoy delicious meals.
+        </p>
+
+        <div class="food-container" id="food-container">
+
+            <!-- JavaScript will display food items here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- CART SECTION -->
+
+    <section class="cart-section" id="cart">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cart-items">
+
+            <p>Your cart is empty!</p>
+
+        </div>
+
+        <div class="cart-total">
+
+            <h3>Total: ₹<span id="total-price">0</span></h3>
+
+            <button onclick="placeOrder()" class="order-button">
+                Place Order
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <h2>About Campus Bites</h2>
+
+        <p>
+            Campus Bites is a digital food ordering platform designed
+            especially for college students. Our aim is to make canteen
+            food ordering simple, convenient and time-saving.
+
+            Students can explore the menu, select their favourite food,
+            add items to their cart and place orders without standing
+            in long queues.
+        </p>
+
+        <div class="about-features">
+
+            <div>⚡ Quick Ordering</div>
+            <div>🍽️ Fresh Food</div>
+            <div>💰 Student-Friendly Prices</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Have questions? We would love to hear from you!</p>
+
+        <p>📍 College Campus Canteen</p>
+
+        <p>📧 campusbites@gmail.com</p>
+
+        <p>📞 +91 9876543210</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Campus Bites | College Canteen Food Ordering</p>
+
+        <p>Made with ❤️ for College Students</p>
+
+    </footer>
+
+
+    <script src="content.js"></script>
+
+</body>
+
+</html>!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites | College Canteen</title>
+
+    <link rel="stylesheet" href="content.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">🍔 Campus Bites</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#cart" class="cart-button">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Delicious Food, <br> Just a Click Away!</h1>
+
+            <p>
+                Order your favourite meals from your college canteen.
+                Fresh food, affordable prices and quick service.
+            </p>
+
+            <a href="#menu" class="main-button">Order Now</a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                alt="Delicious pizza">
+        </div>
+
+    </section>
+
+
+    <!-- FOOD CATEGORIES -->
+
+    <section class="categories">
+
+        <h2>Explore Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">🍕 Pizza</div>
+            <div class="category-card">🍔 Burgers</div>
+            <div class="category-card">🥪 Sandwiches</div>
+            <div class="category-card">🍜 Snacks</div>
+            <div class="category-card">🥤 Drinks</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD MENU -->
+
+    <section class="menu-section" id="menu">
+
+        <h2>Our Popular Menu</h2>
+
+        <p class="section-description">
+            Choose your favourite food and enjoy delicious meals.
+        </p>
+
+        <div class="food-container" id="food-container">
+
+            <!-- JavaScript will display food items here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- CART SECTION -->
+
+    <section class="cart-section" id="cart">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cart-items">
+
+            <p>Your cart is empty!</p>
+
+        </div>
+
+        <div class="cart-total">
+
+            <h3>Total: ₹<span id="total-price">0</span></h3>
+
+            <button onclick="placeOrder()" class="order-button">
+                Place Order
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <h2>About Campus Bites</h2>
+
+        <p>
+            Campus Bites is a digital food ordering platform designed
+            especially for college students. Our aim is to make canteen
+            food ordering simple, convenient and time-saving.
+
+            Students can explore the menu, select their favourite food,
+            add items to their cart and place orders without standing
+            in long queues.
+        </p>
+
+        <div class="about-features">
+
+            <div>⚡ Quick Ordering</div>
+            <div>🍽️ Fresh Food</div>
+            <div>💰 Student-Friendly Prices</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Have questions? We would love to hear from you!</p>
+
+        <p>📍 College Campus Canteen</p>
+
+        <p>📧 campusbites@gmail.com</p>
+
+        <p>📞 +91 9876543210</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Campus Bites | College Canteen Food Ordering</p>
+
+        <p>Made with ❤️ for College Students</p>
+
+    </footer>
+
+
+    <script src="content.js"></script>
+
+</body>
+
+</html>!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites | College Canteen</title>
+
+    <link rel="stylesheet" href="content.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">🍔 Campus Bites</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#cart" class="cart-button">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Delicious Food, <br> Just a Click Away!</h1>
+
+            <p>
+                Order your favourite meals from your college canteen.
+                Fresh food, affordable prices and quick service.
+            </p>
+
+            <a href="#menu" class="main-button">Order Now</a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                alt="Delicious pizza">
+        </div>
+
+    </section>
+
+
+    <!-- FOOD CATEGORIES -->
+
+    <section class="categories">
+
+        <h2>Explore Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">🍕 Pizza</div>
+            <div class="category-card">🍔 Burgers</div>
+            <div class="category-card">🥪 Sandwiches</div>
+            <div class="category-card">🍜 Snacks</div>
+            <div class="category-card">🥤 Drinks</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD MENU -->
+
+    <section class="menu-section" id="menu">
+
+        <h2>Our Popular Menu</h2>
+
+        <p class="section-description">
+            Choose your favourite food and enjoy delicious meals.
+        </p>
+
+        <div class="food-container" id="food-container">
+
+            <!-- JavaScript will display food items here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- CART SECTION -->
+
+    <section class="cart-section" id="cart">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cart-items">
+
+            <p>Your cart is empty!</p>
+
+        </div>
+
+        <div class="cart-total">
+
+            <h3>Total: ₹<span id="total-price">0</span></h3>
+
+            <button onclick="placeOrder()" class="order-button">
+                Place Order
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <h2>About Campus Bites</h2>
+
+        <p>
+            Campus Bites is a digital food ordering platform designed
+            especially for college students. Our aim is to make canteen
+            food ordering simple, convenient and time-saving.
+
+            Students can explore the menu, select their favourite food,
+            add items to their cart and place orders without standing
+            in long queues.
+        </p>
+
+        <div class="about-features">
+
+            <div>⚡ Quick Ordering</div>
+            <div>🍽️ Fresh Food</div>
+            <div>💰 Student-Friendly Prices</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Have questions? We would love to hear from you!</p>
+
+        <p>📍 College Campus Canteen</p>
+
+        <p>📧 campusbites@gmail.com</p>
+
+        <p>📞 +91 9876543210</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Campus Bites | College Canteen Food Ordering</p>
+
+        <p>Made with ❤️ for College Students</p>
+
+    </footer>
+
+
+    <script src="content.js"></script>
+
+</body>
+
+</html>!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites | College Canteen</title>
+
+    <link rel="stylesheet" href="content.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">🍔 Campus Bites</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#cart" class="cart-button">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Delicious Food, <br> Just a Click Away!</h1>
+
+            <p>
+                Order your favourite meals from your college canteen.
+                Fresh food, affordable prices and quick service.
+            </p>
+
+            <a href="#menu" class="main-button">Order Now</a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                alt="Delicious pizza">
+        </div>
+
+    </section>
+
+
+    <!-- FOOD CATEGORIES -->
+
+    <section class="categories">
+
+        <h2>Explore Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">🍕 Pizza</div>
+            <div class="category-card">🍔 Burgers</div>
+            <div class="category-card">🥪 Sandwiches</div>
+            <div class="category-card">🍜 Snacks</div>
+            <div class="category-card">🥤 Drinks</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD MENU -->
+
+    <section class="menu-section" id="menu">
+
+        <h2>Our Popular Menu</h2>
+
+        <p class="section-description">
+            Choose your favourite food and enjoy delicious meals.
+        </p>
+
+        <div class="food-container" id="food-container">
+
+            <!-- JavaScript will display food items here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- CART SECTION -->
+
+    <section class="cart-section" id="cart">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cart-items">
+
+            <p>Your cart is empty!</p>
+
+        </div>
+
+        <div class="cart-total">
+
+            <h3>Total: ₹<span id="total-price">0</span></h3>
+
+            <button onclick="placeOrder()" class="order-button">
+                Place Order
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <h2>About Campus Bites</h2>
+
+        <p>
+            Campus Bites is a digital food ordering platform designed
+            especially for college students. Our aim is to make canteen
+            food ordering simple, convenient and time-saving.
+
+            Students can explore the menu, select their favourite food,
+            add items to their cart and place orders without standing
+            in long queues.
+        </p>
+
+        <div class="about-features">
+
+            <div>⚡ Quick Ordering</div>
+            <div>🍽️ Fresh Food</div>
+            <div>💰 Student-Friendly Prices</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Have questions? We would love to hear from you!</p>
+
+        <p>📍 College Campus Canteen</p>
+
+        <p>📧 campusbites@gmail.com</p>
+
+        <p>📞 +91 9876543210</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Campus Bites | College Canteen Food Ordering</p>
+
+        <p>Made with ❤️ for College Students</p>
+
+    </footer>
+
+
+    <script src="content.js"></script>
+
+</body>
+
+</html>!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites | College Canteen</title>
+
+    <link rel="stylesheet" href="content.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">🍔 Campus Bites</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#cart" class="cart-button">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Delicious Food, <br> Just a Click Away!</h1>
+
+            <p>
+                Order your favourite meals from your college canteen.
+                Fresh food, affordable prices and quick service.
+            </p>
+
+            <a href="#menu" class="main-button">Order Now</a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                alt="Delicious pizza">
+        </div>
+
+    </section>
+
+
+    <!-- FOOD CATEGORIES -->
+
+    <section class="categories">
+
+        <h2>Explore Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">🍕 Pizza</div>
+            <div class="category-card">🍔 Burgers</div>
+            <div class="category-card">🥪 Sandwiches</div>
+            <div class="category-card">🍜 Snacks</div>
+            <div class="category-card">🥤 Drinks</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD MENU -->
+
+    <section class="menu-section" id="menu">
+
+        <h2>Our Popular Menu</h2>
+
+        <p class="section-description">
+            Choose your favourite food and enjoy delicious meals.
+        </p>
+
+        <div class="food-container" id="food-container">
+
+            <!-- JavaScript will display food items here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- CART SECTION -->
+
+    <section class="cart-section" id="cart">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cart-items">
+
+            <p>Your cart is empty!</p>
+
+        </div>
+
+        <div class="cart-total">
+
+            <h3>Total: ₹<span id="total-price">0</span></h3>
+
+            <button onclick="placeOrder()" class="order-button">
+                Place Order
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <h2>About Campus Bites</h2>
+
+        <p>
+            Campus Bites is a digital food ordering platform designed
+            especially for college students. Our aim is to make canteen
+            food ordering simple, convenient and time-saving.
+
+            Students can explore the menu, select their favourite food,
+            add items to their cart and place orders without standing
+            in long queues.
+        </p>
+
+        <div class="about-features">
+
+            <div>⚡ Quick Ordering</div>
+            <div>🍽️ Fresh Food</div>
+            <div>💰 Student-Friendly Prices</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Have questions? We would love to hear from you!</p>
+
+        <p>📍 College Campus Canteen</p>
+
+        <p>📧 campusbites@gmail.com</p>
+
+        <p>📞 +91 9876543210</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Campus Bites | College Canteen Food Ordering</p>
+
+        <p>Made with ❤️ for College Students</p>
+
+    </footer>
+
+
+    <script src="content.js"></script>
+
+</body>
+
+</html>!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites | College Canteen</title>
+
+    <link rel="stylesheet" href="content.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">🍔 Campus Bites</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#cart" class="cart-button">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Delicious Food, <br> Just a Click Away!</h1>
+
+            <p>
+                Order your favourite meals from your college canteen.
+                Fresh food, affordable prices and quick service.
+            </p>
+
+            <a href="#menu" class="main-button">Order Now</a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                alt="Delicious pizza">
+        </div>
+
+    </section>
+
+
+    <!-- FOOD CATEGORIES -->
+
+    <section class="categories">
+
+        <h2>Explore Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">🍕 Pizza</div>
+            <div class="category-card">🍔 Burgers</div>
+            <div class="category-card">🥪 Sandwiches</div>
+            <div class="category-card">🍜 Snacks</div>
+            <div class="category-card">🥤 Drinks</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD MENU -->
+
+    <section class="menu-section" id="menu">
+
+        <h2>Our Popular Menu</h2>
+
+        <p class="section-description">
+            Choose your favourite food and enjoy delicious meals.
+        </p>
+
+        <div class="food-container" id="food-container">
+
+            <!-- JavaScript will display food items here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- CART SECTION -->
+
+    <section class="cart-section" id="cart">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cart-items">
+
+            <p>Your cart is empty!</p>
+
+        </div>
+
+        <div class="cart-total">
+
+            <h3>Total: ₹<span id="total-price">0</span></h3>
+
+            <button onclick="placeOrder()" class="order-button">
+                Place Order
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <h2>About Campus Bites</h2>
+
+        <p>
+            Campus Bites is a digital food ordering platform designed
+            especially for college students. Our aim is to make canteen
+            food ordering simple, convenient and time-saving.
+
+            Students can explore the menu, select their favourite food,
+            add items to their cart and place orders without standing
+            in long queues.
+        </p>
+
+        <div class="about-features">
+
+            <div>⚡ Quick Ordering</div>
+            <div>🍽️ Fresh Food</div>
+            <div>💰 Student-Friendly Prices</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Have questions? We would love to hear from you!</p>
+
+        <p>📍 College Campus Canteen</p>
+
+        <p>📧 campusbites@gmail.com</p>
+
+        <p>📞 +91 9876543210</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Campus Bites | College Canteen Food Ordering</p>
+
+        <p>Made with ❤️ for College Students</p>
+
+    </footer>
+
+
+    <script src="content.js"></script>
+
+</body>
+
+</html>!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites | College Canteen</title>
+
+    <link rel="stylesheet" href="content.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">🍔 Campus Bites</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#cart" class="cart-button">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Delicious Food, <br> Just a Click Away!</h1>
+
+            <p>
+                Order your favourite meals from your college canteen.
+                Fresh food, affordable prices and quick service.
+            </p>
+
+            <a href="#menu" class="main-button">Order Now</a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                alt="Delicious pizza">
+        </div>
+
+    </section>
+
+
+    <!-- FOOD CATEGORIES -->
+
+    <section class="categories">
+
+        <h2>Explore Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">🍕 Pizza</div>
+            <div class="category-card">🍔 Burgers</div>
+            <div class="category-card">🥪 Sandwiches</div>
+            <div class="category-card">🍜 Snacks</div>
+            <div class="category-card">🥤 Drinks</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD MENU -->
+
+    <section class="menu-section" id="menu">
+
+        <h2>Our Popular Menu</h2>
+
+        <p class="section-description">
+            Choose your favourite food and enjoy delicious meals.
+        </p>
+
+        <div class="food-container" id="food-container">
+
+            <!-- JavaScript will display food items here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- CART SECTION -->
+
+    <section class="cart-section" id="cart">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cart-items">
+
+            <p>Your cart is empty!</p>
+
+        </div>
+
+        <div class="cart-total">
+
+            <h3>Total: ₹<span id="total-price">0</span></h3>
+
+            <button onclick="placeOrder()" class="order-button">
+                Place Order
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <h2>About Campus Bites</h2>
+
+        <p>
+            Campus Bites is a digital food ordering platform designed
+            especially for college students. Our aim is to make canteen
+            food ordering simple, convenient and time-saving.
+
+            Students can explore the menu, select their favourite food,
+            add items to their cart and place orders without standing
+            in long queues.
+        </p>
+
+        <div class="about-features">
+
+            <div>⚡ Quick Ordering</div>
+            <div>🍽️ Fresh Food</div>
+            <div>💰 Student-Friendly Prices</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Have questions? We would love to hear from you!</p>
+
+        <p>📍 College Campus Canteen</p>
+
+        <p>📧 campusbites@gmail.com</p>
+
+        <p>📞 +91 9876543210</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Campus Bites | College Canteen Food Ordering</p>
+
+        <p>Made with ❤️ for College Students</p>
+
+    </footer>
+
+
+    <script src="content.js"></script>
+
+</body>
+
+</html>!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites | College Canteen</title>
+
+    <link rel="stylesheet" href="content.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">🍔 Campus Bites</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#cart" class="cart-button">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Delicious Food, <br> Just a Click Away!</h1>
+
+            <p>
+                Order your favourite meals from your college canteen.
+                Fresh food, affordable prices and quick service.
+            </p>
+
+            <a href="#menu" class="main-button">Order Now</a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                alt="Delicious pizza">
+        </div>
+
+    </section>
+
+
+    <!-- FOOD CATEGORIES -->
+
+    <section class="categories">
+
+        <h2>Explore Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">🍕 Pizza</div>
+            <div class="category-card">🍔 Burgers</div>
+            <div class="category-card">🥪 Sandwiches</div>
+            <div class="category-card">🍜 Snacks</div>
+            <div class="category-card">🥤 Drinks</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD MENU -->
+
+    <section class="menu-section" id="menu">
+
+        <h2>Our Popular Menu</h2>
+
+        <p class="section-description">
+            Choose your favourite food and enjoy delicious meals.
+        </p>
+
+        <div class="food-container" id="food-container">
+
+            <!-- JavaScript will display food items here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- CART SECTION -->
+
+    <section class="cart-section" id="cart">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cart-items">
+
+            <p>Your cart is empty!</p>
+
+        </div>
+
+        <div class="cart-total">
+
+            <h3>Total: ₹<span id="total-price">0</span></h3>
+
+            <button onclick="placeOrder()" class="order-button">
+                Place Order
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <h2>About Campus Bites</h2>
+
+        <p>
+            Campus Bites is a digital food ordering platform designed
+            especially for college students. Our aim is to make canteen
+            food ordering simple, convenient and time-saving.
+
+            Students can explore the menu, select their favourite food,
+            add items to their cart and place orders without standing
+            in long queues.
+        </p>
+
+        <div class="about-features">
+
+            <div>⚡ Quick Ordering</div>
+            <div>🍽️ Fresh Food</div>
+            <div>💰 Student-Friendly Prices</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Have questions? We would love to hear from you!</p>
+
+        <p>📍 College Campus Canteen</p>
+
+        <p>📧 campusbites@gmail.com</p>
+
+        <p>📞 +91 9876543210</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Campus Bites | College Canteen Food Ordering</p>
+
+        <p>Made with ❤️ for College Students</p>
+
+    </footer>
+
+
+    <script src="content.js"></script>
+
+</body>
+
+</html>!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites | College Canteen</title>
+
+    <link rel="stylesheet" href="content.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">🍔 Campus Bites</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#cart" class="cart-button">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Delicious Food, <br> Just a Click Away!</h1>
+
+            <p>
+                Order your favourite meals from your college canteen.
+                Fresh food, affordable prices and quick service.
+            </p>
+
+            <a href="#menu" class="main-button">Order Now</a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                alt="Delicious pizza">
+        </div>
+
+    </section>
+
+
+    <!-- FOOD CATEGORIES -->
+
+    <section class="categories">
+
+        <h2>Explore Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">🍕 Pizza</div>
+            <div class="category-card">🍔 Burgers</div>
+            <div class="category-card">🥪 Sandwiches</div>
+            <div class="category-card">🍜 Snacks</div>
+            <div class="category-card">🥤 Drinks</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD MENU -->
+
+    <section class="menu-section" id="menu">
+
+        <h2>Our Popular Menu</h2>
+
+        <p class="section-description">
+            Choose your favourite food and enjoy delicious meals.
+        </p>
+
+        <div class="food-container" id="food-container">
+
+            <!-- JavaScript will display food items here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- CART SECTION -->
+
+    <section class="cart-section" id="cart">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cart-items">
+
+            <p>Your cart is empty!</p>
+
+        </div>
+
+        <div class="cart-total">
+
+            <h3>Total: ₹<span id="total-price">0</span></h3>
+
+            <button onclick="placeOrder()" class="order-button">
+                Place Order
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <h2>About Campus Bites</h2>
+
+        <p>
+            Campus Bites is a digital food ordering platform designed
+            especially for college students. Our aim is to make canteen
+            food ordering simple, convenient and time-saving.
+
+            Students can explore the menu, select their favourite food,
+            add items to their cart and place orders without standing
+            in long queues.
+        </p>
+
+        <div class="about-features">
+
+            <div>⚡ Quick Ordering</div>
+            <div>🍽️ Fresh Food</div>
+            <div>💰 Student-Friendly Prices</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Have questions? We would love to hear from you!</p>
+
+        <p>📍 College Campus Canteen</p>
+
+        <p>📧 campusbites@gmail.com</p>
+
+        <p>📞 +91 9876543210</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Campus Bites | College Canteen Food Ordering</p>
+
+        <p>Made with ❤️ for College Students</p>
+
+    </footer>
+
+
+    <script src="content.js"></script>
+
+</body>
+
+</html>!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites | College Canteen</title>
+
+    <link rel="stylesheet" href="content.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">🍔 Campus Bites</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#cart" class="cart-button">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Delicious Food, <br> Just a Click Away!</h1>
+
+            <p>
+                Order your favourite meals from your college canteen.
+                Fresh food, affordable prices and quick service.
+            </p>
+
+            <a href="#menu" class="main-button">Order Now</a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                alt="Delicious pizza">
+        </div>
+
+    </section>
+
+
+    <!-- FOOD CATEGORIES -->
+
+    <section class="categories">
+
+        <h2>Explore Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">🍕 Pizza</div>
+            <div class="category-card">🍔 Burgers</div>
+            <div class="category-card">🥪 Sandwiches</div>
+            <div class="category-card">🍜 Snacks</div>
+            <div class="category-card">🥤 Drinks</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD MENU -->
+
+    <section class="menu-section" id="menu">
+
+        <h2>Our Popular Menu</h2>
+
+        <p class="section-description">
+            Choose your favourite food and enjoy delicious meals.
+        </p>
+
+        <div class="food-container" id="food-container">
+
+            <!-- JavaScript will display food items here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- CART SECTION -->
+
+    <section class="cart-section" id="cart">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cart-items">
+
+            <p>Your cart is empty!</p>
+
+        </div>
+
+        <div class="cart-total">
+
+            <h3>Total: ₹<span id="total-price">0</span></h3>
+
+            <button onclick="placeOrder()" class="order-button">
+                Place Order
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <h2>About Campus Bites</h2>
+
+        <p>
+            Campus Bites is a digital food ordering platform designed
+            especially for college students. Our aim is to make canteen
+            food ordering simple, convenient and time-saving.
+
+            Students can explore the menu, select their favourite food,
+            add items to their cart and place orders without standing
+            in long queues.
+        </p>
+
+        <div class="about-features">
+
+            <div>⚡ Quick Ordering</div>
+            <div>🍽️ Fresh Food</div>
+            <div>💰 Student-Friendly Prices</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Have questions? We would love to hear from you!</p>
+
+        <p>📍 College Campus Canteen</p>
+
+        <p>📧 campusbites@gmail.com</p>
+
+        <p>📞 +91 9876543210</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Campus Bites | College Canteen Food Ordering</p>
+
+        <p>Made with ❤️ for College Students</p>
+
+    </footer>
+
+
+    <script src="content.js"></script>
+
+</body>
+
+</html>
